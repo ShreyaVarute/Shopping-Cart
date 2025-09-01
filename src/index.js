@@ -13,5 +13,6 @@ root.render(
 );
 
 console.log("Feature: Login functionality added.");
+console.log("Feature: Shopping cart functionality added.");
 
 reportWebVitals();
