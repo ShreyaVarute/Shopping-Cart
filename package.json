@@ -1,6 +1,7 @@
 {
   "name": "shop_cart",
   "version": "0.1.0",
+  "homepage": "/shopping-cart",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.0",
